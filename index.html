@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WLAI — All the Links (v2)</title>
+<style>
+  body{font-family:system-ui,sans-serif;background:#0e2a21;color:#f4f1e8;margin:0;padding:24px 16px 48px}
+  main{max-width:640px;margin:0 auto}
+  h1{font-size:22px;margin:0 0 4px}
+  p.sub{color:#9db8a4;margin:0 0 24px;font-size:14px}
+  h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#9db8a4;margin:28px 0 8px}
+  a.row{display:block;background:#14342a;border:1px solid #24503f;border-radius:10px;padding:12px 14px;margin:8px 0;color:#f4f1e8;text-decoration:none}
+  a.row:hover{border-color:#9db8a4}
+  a.row b{font-size:16px}
+  a.row span{display:block;font-size:13px;color:#9db8a4;margin-top:2px}
+  .chip{display:inline-block;font-size:11px;font-weight:700;border-radius:99px;padding:1px 8px;margin-left:8px;vertical-align:2px}
+  .live{background:#2e7d4f;color:#fff}.dev{background:#8a6d1f;color:#fff}.staff{background:#5b4a8a;color:#fff}.down{background:#a33327;color:#fff}.plain{background:#33523f;color:#f4f1e8}
+  .note{background:#14342a;border:1px dashed #24503f;border-radius:10px;padding:12px 14px;font-size:14px;margin:8px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>WLAI — All the Links</h1>
+<p class="sub">Every WLAI page and service in one place. <b>Version 2 — updated Nov 29, 2026, evening. Every link re-checked tonight.</b> Delete the old copy of this page; this one replaces it.</p>
+
+<h2>The sites</h2>
+<a class="row" href="https://wlai.ca"><b>wlai.ca</b><span class="chip live">LIVE</span><span>The public site — LIVE since Nov 29, 2026.</span></a>
+<a class="row" href="https://wlai.ca/portal?days=7"><b>Site analytics — owner portal</b><span class="chip live">LIVE</span><span>THE analytics page for wlai.ca: page views, chats with William, inquiries, bookings and tool uses, last 7 days — plus the "needs attention" strip. This is the one to bookmark. (Counters restart on each site redeploy.)</span></a>
+<a class="row" href="https://wlai.ca/receptionist.html"><b>Receptionist page (live)</b><span class="chip live">LIVE</span><span>The Will / AI receptionist sales page on wlai.ca.</span></a>
+<a class="row" href="https://wlai.ca/book.html"><b>Booking page (live)</b><span class="chip live">LIVE</span><span>Where visitors book a meeting — writes straight to the Google Calendar.</span></a>
+<a class="row" href="https://wlai-site-dev-qbs1.onrender.com"><b>Dev preview</b><span class="chip dev">DEV</span><span>The preview build — everything new lands here first. Blocked from Google indexing. Its numbers and data are test data, not the real site's.</span></a>
+<a class="row" href="https://wlai-site-dev-qbs1.onrender.com/portal?days=7"><b>Owner portal (dev preview)</b><span class="chip dev">DEV</span><span>Same portal, but for the PREVIEW site only — it counts preview visits, not wlai.ca visitors. For real numbers use the live portal above.</span></a>
+<a class="row" href="https://wlai-site-dev-qbs1.onrender.com/receptionist.html"><b>Receptionist page (dev)</b><span class="chip dev">DEV</span><span>The Will / AI receptionist sales page, preview build.</span></a>
+<a class="row" href="https://wlai.ca/hub.php"><b>Staff hub (live)</b><span class="chip staff">STAFF</span><span>Ours only — the production hub: every page and service on wlai.ca, incl. AI health.</span></a>
+<a class="row" href="https://wlai.ca/pages.php"><b>Page analytics (staff, live)</b><span class="chip staff">STAFF</span><span>Which pages on wlai.ca get viewed, in detail. The friendlier summary is the owner portal above.</span></a>
+<a class="row" href="https://wlai-site-dev-qbs1.onrender.com/hub.php"><b>Staff hub (dev)</b><span class="chip staff">STAFF</span><span>Ours only — monitors the preview build and its services.</span></a>
+<a class="row" href="https://wlai-site-dev-qbs1.onrender.com/lab.php"><b>The Lab (dev)</b><span class="chip staff">STAFF</span><span>Model playground (video/image/text), inside the hub password. Uses the Gemini prepay credits.</span></a>
+
+<h2>AI status right now</h2>
+<div class="note"><b>William (site chat)</b> <span class="chip live">WORKING</span> — paid Gemini wallet funded Nov 29 (CA$52.19), with a free-tier fallback behind it.<br>
+<b>Will (phone receptionist, 778.648.2234)</b> <span class="chip live">WORKING</span> — ElevenLabs, separate system. Funded Nov 29 (US$20 pay-as-you-go); calls capped at 4 minutes.</div>
+
+<h2>Behind the scenes</h2>
+<a class="row" href="https://wlai-call-backend.onrender.com"><b>Call backend</b><span>Receives Will's post-call summaries, emails them to info@, holds the caller-recognition list. (Sleeps when idle — first load can take ~a minute.)</span></a>
+<a class="row" href="https://wlai-rag-service-ial2.onrender.com"><b>RAG service</b><span>The brain behind the fishing-regs demo. The demo is a static page now; this service is idle and sleeps when unused (wakes in ~a minute; a blank or 404 page means it's awake — that's normal).</span></a>
+<a class="row" href="https://dashboard.render.com"><b>Render dashboard</b><span>Where all the services live: wlai-site, wlai-site-dev, wlai-rag-service, wlai-call-backend.</span></a>
+<a class="row" href="https://github.com/wlai-ca/wlai-site"><b>GitHub — wlai-site</b><span>The website code. Work happens on the dev branch. (Private repo — opens when you're signed in to GitHub.)</span></a>
+<a class="row" href="https://github.com/wlai-ca/wlai-call-backend"><b>GitHub — wlai-call-backend</b><span>The call backend code. (Private repo — opens when you're signed in to GitHub.)</span></a>
+
+<h2>Will — phone &amp; voice</h2>
+<a class="row" href="https://elevenlabs.io/app/agents"><b>ElevenLabs agents</b><span>Will (inbound) and WLAI Outbound (Will) live here, under the agent account.</span></a>
+<a class="row" href="https://elevenlabs.io/app/talk-to?agent_id=agent_1101m82dbn3sf4gtcanrahe833jw"><b>Talk to Will (browser test)</b><span>Talk to the receptionist in your browser — no caller ID on web calls.</span></a>
+<a class="row" href="https://voip.ms"><b>VoIP.ms portal</b><span>The phone account: number 778.648.2234 (Smithers), ~US$1.10/mo + $0.009/min.</span></a>
+
+<h2>Google, money &amp; sheets</h2>
+<a class="row" href="https://aistudio.google.com/projects"><b>AI Studio — projects &amp; billing</b><span>Where the Gemini prepay balance lives. This is the page for top-ups.</span></a>
+<a class="row" href="https://aistudio.google.com/apikey"><b>AI Studio — API keys</b><span>Where new Gemini keys are created (free-tier key for the fallback goes here).</span></a>
+<a class="row" href="https://docs.google.com/spreadsheets/d/1WYxR5NmR3pVBnm5RMKV0L7J-MtWDukxPQBAEtI06Stw"><b>WLAI Lead List — Williams Lake</b><span>37 leads, categorized for the outreach campaigns. (Opens with your Google sign-in.)</span></a>
+<a class="row" href="https://docs.google.com/spreadsheets/d/1UJDooLBkNdvMGKCpvzdGgD9J06xQ1yu0-ZGL96nqFhc"><b>WLAI Call Log</b><span>Every Will call: time, caller, what was discussed, what was promised. (Bud syncs rows from Will's summary emails every 4 hours; the Nov 27 test call is logged.) (Opens with your Google sign-in.)</span></a>
+<a class="row" href="https://resend.com"><b>Resend</b><span>Sends the booking alerts, lead alerts, and call-summary emails from info@wlai.ca.</span></a>
+
+<h2>Public face</h2>
+<a class="row" href="https://www.facebook.com/profile.php?id=61594706648974"><b>WLAI Facebook Page</b><span>Cover and bio are live (Nov 29). No posts yet — nothing posts without your go.</span></a>
+<a class="row" href="mailto:info@wlai.ca"><b>info@wlai.ca</b><span>The public email — forwards to Bud's mailbox; Bud drafts, you approve, Bud sends.</span></a>
+</main>
+</body>
+</html>
